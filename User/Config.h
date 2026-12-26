@@ -140,6 +140,6 @@
 #define GEAR_NUM        3            /* 档位数 */
 #define GEAR_SPEED_0    110          /* 低速档最大 PWM（烧驱动后已调低，稳妥） */
 #define GEAR_SPEED_1    160          /* 中速档最大 PWM */
-#define GEAR_SPEED_2    200          /* 高速档最大 PWM */
+#define GEAR_SPEED_2    220          /* 高速档最大 PWM */
 
 #endif /* __CONFIG_H */
