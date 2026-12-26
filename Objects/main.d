@@ -1,0 +1,10 @@
+.\objects\main.o: User\main.c
+.\objects\main.o: .\System\Delay.h
+.\objects\main.o: D:\Apps\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\main.o: .\Hardware\Mecanum.h
+.\objects\main.o: .\Hardware\PS2.h
+.\objects\main.o: .\Hardware\Serial.h
+.\objects\main.o: .\Hardware\I2C.h
+.\objects\main.o: .\Hardware\Board.h
+.\objects\main.o: User\Control.h
+.\objects\main.o: User\Config.h
