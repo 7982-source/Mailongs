@@ -138,8 +138,8 @@
 #define STICK_CENTER    128          /* 摇杆中点值 */
 #define STICK_DEADZONE  18           /* 死区，可实测调整 */
 #define GEAR_NUM        3            /* 档位数 */
-#define GEAR_SPEED_0    200          /* 低速档最大 PWM（烧驱动后已调低，稳妥） */
-#define GEAR_SPEED_1    350          /* 中速档最大 PWM */
-#define GEAR_SPEED_2    500          /* 高速档最大 PWM */
+#define GEAR_SPEED_0    100          /* 低速档最大 PWM（烧驱动后已调低，稳妥） */
+#define GEAR_SPEED_1    150          /* 中速档最大 PWM */
+#define GEAR_SPEED_2    300          /* 高速档最大 PWM */
 
 #endif /* __CONFIG_H */
